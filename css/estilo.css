@@ -1,0 +1,261 @@
+
+/* CONFIGURACOES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* CABECALHO */
+header {
+    background-color: bisque;
+    color: #333;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+/* MENU DE NAVEGACAO */
+nav {
+    background-color: #198754;
+    padding: 15px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+/* EFEITO HOVER NO MENU */
+nav ul li a:hover {
+    color: #00d4ff;
+}
+
+/* CONTEUDO PRINCIPAL */
+main {
+    padding: 30px 20px;
+    text-align: center;
+}
+
+section h2 {
+    color: #198754;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+section p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* SELETOR DE CLASSE */
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+.destaque {
+    color: #198754;
+    font-weight: bold;
+}
+
+/* LINKS */
+section a {
+    background-color: #198754;
+    color: #ffffff;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    display: inline-block;
+}
+
+section a:hover {
+    background-color: #12663e;
+}
+
+/* FORMULARIO DE CONTACTO */
+#contacto {
+    padding: 20px;
+}
+
+form {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: lightgreen;
+    border-radius: 10px;
+}
+
+form label {
+    display: block;
+    margin-top: 15px;
+    text-align: left;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* BOTOES */
+form button {
+    background-color: #198754;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: darkgreen;
+}
+
+/* CSS GRID */
+.container-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+/* ELEMENTOS DO GRID */
+.card {
+    background-color: #f2f2f2;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+/* RODAPE */
+footer {
+    background-color: #198754;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* RESPONSIVIDADE PARA TELEMOVEIS */
+@media screen and (max-width: 768px) {
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    section h2 {
+        font-size: 25px;
+    }
+
+    main {
+        padding: 15px 10px;
+    }
+
+    form {
+        width: 100%;
+    }
+
+    .container-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* ESTILIZACAO DA TABELA */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px auto;
+    background-color: white;
+}
+
+table th,
+table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+table th {
+    background-color: #198754;
+    color: white;
+}
+
+table tr:hover {
+    background-color: #e8f5e9;
+}
+
+/* TITULOS DOS CARTOES */
+.card h3 {
+    color: #198754;
+    margin-bottom: 10px;
+}
+
+/* RESPONSIVIDADE DA TABELA */
+@media screen and (max-width: 768px) {
+    table {
+        font-size: 13px;
+    }
+
+    table th,
+    table td {
+        padding: 7px;
+    }
+}
+
+.imagem-sobre {
+    width: 80%;
+    max-width: 500px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 20px auto;
+    display: block;
+}
+
+@media screen and (max-width: 768px) {
+    .imagem-sobre {
+        width: 100%;
+        height: auto;
+    }
+}
+
