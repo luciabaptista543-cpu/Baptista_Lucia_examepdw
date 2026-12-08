@@ -3,7 +3,7 @@ plataforma web que aproxima estudantes universitários das oportunidades de est�
 
 /** Link do webite: https://luciabaptista543-cpu.github.io/Baptista_Lucia_examepdw/ 
 
-Objetivo
+Objetivo:
 facilitar o acesso dos estudantes ás oportunidades de aprendizagem profissional e ao mercado de trabalho.
 
 Áreas de estágio:
